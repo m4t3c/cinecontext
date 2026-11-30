@@ -1,72 +1,43 @@
-# ===== Dati locali =====
+# Local data (Letterboxd exports, datasets)
 /data
 
-# ===== Variabili d'ambiente e segreti =====
+# Environment variables and secrets
 .env*
 !.env.example
 
-# ===== Python =====
+# Python
 __pycache__/
 *.py[cod]
-.venv
+.venv/
 *.egg-info/
 build/
 dist/
 
-# Cache di linter, type checker e test
+# Linter, type checker and test caches
 .ruff_cache/
 .mypy_cache/
 .pytest_cache/
-
-# Coverage
 .coverage
 .coverage.*
-coverage.xml
 htmlcov/
 
-# ===== Node / Next.js =====
-node_modules
+# Node / Next.js
+node_modules/
 .next/
-out/
-coverage/
 next-env.d.ts
 *.tsbuildinfo
-.vercel
 
-# ===== Log =====
+# Logs
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
 
-# ===== Sistema operativo =====
-# macOS
+# OS files
 .DS_Store
-._*
-
-# Windows
 Thumbs.db
-Desktop.ini
 
-# Linux
-*~
-
-# ===== Editor e IDE =====
-# VS Code (restano versionate le impostazioni condivise)
-.vscode/*
-!.vscode/settings.json
-!.vscode/extensions.json
-!.vscode/launch.json
-!.vscode/tasks.json
-
-# JetBrains
+# Editors
+.vscode/
 .idea/
 
-# Vim
-*.swp
-*.swo
-
-# ===== Claude Code (impostazioni personali) =====
+# Personal Claude Code files
 .claude/settings.local.json
 CLAUDE.md
