@@ -1,0 +1,19 @@
+[project]
+name = "cinecontext-backend"
+version = "0.1.0"
+description = "Backend API for cinecontext"
+authors = [
+    { name = "Matteo Coppa", email = "155839115+m4t3c@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
